@@ -55,12 +55,16 @@ LAUSD's work on declining enrollment and school consolidation.
 1. How do closures affect crime, housing values and population nearby?
 2. Does it matter what happens to the building?
 3. Which neighborhoods tend to lose schools?
+4. How do closures affect community cohesion, such as social ties, civic participation and
+   trust in the district?
 
 **D. Enrollment decline and finance**
 1. What drives enrollment decline in large urban districts, and in California specifically?
 2. What does decline cost districts, and which costs are fixed?
 3. How much do closures actually save, and how quickly?
 4. How do California's funding rules treat declining enrollment?
+5. What does it cost to vacate old buildings (security, maintenance, decommissioning,
+   moving staff and programs), and how much of the projected savings do these costs offset?
 
 **E. Law and district decisions**
 1. What does California law (AB1912, Attorney General guidance, civil-rights rules)
