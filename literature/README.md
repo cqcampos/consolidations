@@ -117,6 +117,11 @@ citations in each paper, both the papers it cites and the papers that cite it.
    rather than leaving it blank. Use the dropdown values where a column has them.
 5. Search the other tabs before adding a source, so the same work isn't entered twice.
 
+**On using AI:** You can use AI tools to help find sources, but be comprehensive and careful
+about how you steer the searches: try several phrasings and don't let the tool narrow the
+topic for you. **You must read every source you enter.** Check every key conclusion,
+number and citation against the original document, not against the AI's summary.
+
 ## Topic summaries
 
 Each topic ends with a 1-2 page summary saved to `summaries/{Tab}_{topic}.md`.
